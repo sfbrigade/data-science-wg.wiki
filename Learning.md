@@ -21,3 +21,4 @@
 - [data.table](https://www.datacamp.com/courses/data-table-data-manipulation-r-tutorial) Offers an alternative to data.frames, is very fast and incorporates some of the features of `dplyr` in its DF manipulation syntax.  Do the [tutorial](https://www.datacamp.com/courses/data-table-data-manipulation-r-tutorial).
 - [purrr](https://github.com/hadley/purrr) Functional programming additions for R. Lets you do a lot of useful function composition/application easily.
 - [sparkTable](https://github.com/alexkowa/sparkTable) Makes Tufte-style spark-* charts or tables. Compatible with shiny.
+- [ShinyJS](https://github.com/daattali/shinyjs) Great for incorporating interactive javascript into Shiny apps and markdowns via R code.
