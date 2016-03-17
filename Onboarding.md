@@ -1,0 +1,1 @@
+Use the following resources to get onboarded with the Data Science working group.
