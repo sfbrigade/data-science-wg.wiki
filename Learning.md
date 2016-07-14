@@ -22,3 +22,8 @@
 - [purrr](https://github.com/hadley/purrr) Functional programming additions for R. Lets you do a lot of useful function composition/application easily.
 - [sparkTable](https://github.com/alexkowa/sparkTable) Makes Tufte-style spark-* charts or tables. Compatible with shiny.
 - [ShinyJS](https://github.com/daattali/shinyjs) Great for incorporating interactive javascript into Shiny apps and markdowns via R code.
+
+## Python
+
+### Packages
+ 
