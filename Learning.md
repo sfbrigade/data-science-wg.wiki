@@ -24,6 +24,12 @@
 - [ShinyJS](https://github.com/daattali/shinyjs) Great for incorporating interactive javascript into Shiny apps and markdowns via R code.
 
 ## Python
+Python is powerful. You can do just about everything purely in Python.
 
 ### Packages
- 
+- Fancy plots with [seaborn](https://web.stanford.edu/~mwaskom/software/seaborn/)!
+- Standard plots with [matplotlib](http://matplotlib.org/)!
+- Data wrangling with [pandas](http://pandas.pydata.org/)!
+- Maths ([numpy](http://www.numpy.org/)) and sciences ([scipy](https://www.scipy.org/))
+- Machine learning with [scikit-learn](http://scikit-learn.org/stable)
+- Workbooks with [ipython notebooks](https://ipython.org/notebook.html)
