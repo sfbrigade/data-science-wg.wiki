@@ -1,3 +1,4 @@
 * [Home](https://github.com/sfbrigade/data-science-wg/wiki)
+* [Tools](https://github.com/sfbrigade/data-science-wg/wiki)
 * [GitHub Best Practices](https://github.com/sfbrigade/data-science-wg/wiki/Github)
 * [Learning](https://github.com/sfbrigade/data-science-wg/wiki/Learning)
