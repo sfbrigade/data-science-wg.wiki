@@ -30,3 +30,9 @@ Data Science Tools
 - Maths ([numpy](http://www.numpy.org/)) and sciences ([scipy](https://www.scipy.org/))
 - Machine learning with [scikit-learn](http://scikit-learn.org/stable)
 - Workbooks with [ipython notebooks](https://ipython.org/notebook.html)
+
+# Spark
+
+- Data Bricks (https://databricks.com/try-databricks) 
+    * Free Community Edition that lets you spin up a small Spark cluster from any browser!
+
