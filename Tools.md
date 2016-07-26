@@ -19,3 +19,14 @@ Data Science Tools
 - [purrr](https://github.com/hadley/purrr) Functional programming additions for R. Lets you do a lot of useful function composition/application easily.
 - [sparkTable](https://github.com/alexkowa/sparkTable) Makes Tufte-style spark-* charts or tables. Compatible with shiny.
 - [ShinyJS](https://github.com/daattali/shinyjs) Great for incorporating interactive javascript into Shiny apps and markdowns via R code.
+
+
+# Python
+
+### Packages
+- Fancy plots with [seaborn](https://web.stanford.edu/~mwaskom/software/seaborn/)!
+- Standard plots with [matplotlib](http://matplotlib.org/)!
+- Data wrangling with [pandas](http://pandas.pydata.org/)!
+- Maths ([numpy](http://www.numpy.org/)) and sciences ([scipy](https://www.scipy.org/))
+- Machine learning with [scikit-learn](http://scikit-learn.org/stable)
+- Workbooks with [ipython notebooks](https://ipython.org/notebook.html)
