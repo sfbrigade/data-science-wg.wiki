@@ -25,11 +25,20 @@
 ## Machine Learning
 * [Machine Learning Youtube course](https://www.youtube.com/playlist?list=PLD0F06AA0D2E8FFBA)
   * Many machine learning algorithms and concepts explained very well
+* [Andrew Ng's Course on Machine Learning](https://www.coursera.org/learn/machine-learning)
+  * Comprehensive introduction to machine learning and underlying mechanisms for various algorithms
 
 #### Books
 * [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) by by Trevor Hastie and Rob Tibshirani -  **Free e-book**
-  * Must-read for anyone interested in Machine Learning and aimed at a less mathematically inclined audience
-  * Has useful labs that can be completed in R
+  - Must-read for anyone interested in Machine Learning and aimed at a less mathematically inclined audience
+  - Has useful labs that can be completed in R
+* Elements of Statistical Learning (http://statweb.stanford.edu/~tibs/ElemStatLearn/) by Trevor Hastie, Robert Tibshirani and Jerome Friedman
+  - For anyone who wants an advanced treatment of machine learning models and methods
+
+## Probability & Statistics
+* [Kahn Academy Videos](https://www.khanacademy.org/math/probability)
+  - Great introduction/review of statistics/probability concepts
+
 
 #### Articles/Blog Posts
 * [Approaching Almost any ML problem] (http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
