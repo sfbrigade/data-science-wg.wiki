@@ -17,17 +17,17 @@
 * [Pandas Cheat Sheet](http://www.webpages.uidaho.edu/~stevel/504/Pandas%20DataFrame%20Notes.pdf)
   * Very useful to print out and have handy. 
 
-### Books
+#### Books
 * [Python for Data Analysis](https://www.amazon.com/Python-Data-Analysis-Wrangling-IPython/dp/1449319793) by Wes Mckinney
   * Great resource for learning how to work with the data analysis tools in Python
 
 ## Machine Learning
 
-### Books
+#### Books
 * [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) **Free e-book**
   * Must-read for anyone interested in Machine Learning and aimed at a less mathematically inclined audience
   * Has useful labs that can be completed in R
 
-### Articles/Blog Posts
+#### Articles/Blog Posts
 * [Approaching Almost any ML problem] (http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
 
