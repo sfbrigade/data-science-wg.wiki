@@ -4,6 +4,8 @@
 * [Code Academy](https://www.codecademy.com/)
   * Free site for interactively learning to code in many languages (eg. Python, HTML, SQL, Git etc)
   * Highly recommended for absolute beginners to intermediate 
+* [Learn DataSci.com](http://www.learndatasci.com/best-data-science-online-courses/)
+  * Comprehensive list of online data science courses
 
 ## R 
 
@@ -36,6 +38,7 @@
   - Has useful labs that can be completed in R
 * [Elements of Statistical Learning] (http://statweb.stanford.edu/~tibs/ElemStatLearn/) by Trevor Hastie, Robert Tibshirani and Jerome Friedman - **free e-book**
   - For anyone who wants an advanced treatment of machine learning models and methods
+
 #### Articles/Blog Posts
 * [Approaching Almost any ML problem] (http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
 
