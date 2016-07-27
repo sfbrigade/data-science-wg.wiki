@@ -3,6 +3,10 @@ Data Science Tools
 
 # R
 
+### IDEs
+* [R-Studio](https://www.rstudio.com/) Just don't use R without this. Just don't
+
+
 ### Packages
 - [Hadley Wickham](https://github.com/hadley) Anything that this guy has made. Over the past [10 years](http://priceonomics.com/hadley-wickham-the-man-who-revolutionized-r/), he's made a bunch of tools that have made R a much less clunky language.
     - [ggplot2](http://ggplot2.org/) The best plotting. 
@@ -23,13 +27,17 @@ Data Science Tools
 
 # Python
 
+### IDEs
+* [jupyter notebooks](https://ipython.org/notebook.html) Interactive workbooks
+* [PyCharm](https://www.jetbrains.com/pycharm/) Python IDE with integrated terminal and neat features such as smart autocomplete and SQL database interfaces
+
 ### Packages
-- Fancy plots with [seaborn](https://web.stanford.edu/~mwaskom/software/seaborn/)!
-- Standard plots with [matplotlib](http://matplotlib.org/)!
-- Data wrangling with [pandas](http://pandas.pydata.org/)!
-- Maths ([numpy](http://www.numpy.org/)) and sciences ([scipy](https://www.scipy.org/))
-- Machine learning with [scikit-learn](http://scikit-learn.org/stable)
-- Workbooks with [ipython notebooks](https://ipython.org/notebook.html)
+- [pandas](http://pandas.pydata.org/) Data wrangling/manipulation
+- [numpy](http://www.numpy.org/) and [scipy](https://www.scipy.org/) Data analysis and statistics tools
+* [matplotlib](http://matplotlib.org/) Most commonly used library for data visualization and plotting
+* [seaborn](https://web.stanford.edu/~mwaskom/software/seaborn/) For creating 'prettier' data visualizations
+* [scikit-learn](http://scikit-learn.org/stable) Commonly used machine learning library
+
 
 # Spark
 
