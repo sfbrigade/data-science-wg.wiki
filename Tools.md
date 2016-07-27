@@ -44,6 +44,6 @@ Data Science Tools
 
 # Spark
 
-- Data Bricks (https://databricks.com/try-databricks) 
+- [Data Bricks powered by Spark] (https://databricks.com/try-databricks) 
     * Free Community Edition that lets you spin up a small Spark cluster from any browser!
 
