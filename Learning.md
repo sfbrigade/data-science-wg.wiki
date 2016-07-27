@@ -9,6 +9,8 @@
 
 * [swirl: Learn R, in R](http://swirlstats.com/)
   - Neat interactive way to learn how to do many things in R
+* [R for Cats](http://rforcats.net/)
+  - Being a cat/cat-lover not a strict requirement. Introduction to R for complete beginners
 * [Stat 133 at Berkeley](http://www.stat.berkeley.edu/~s133/all2011.pdf)
 * [Advanced R](http://adv-r.had.co.nz/) Hadley Wickham's interactive companion for his Advanced R book. If you want to learn how the language actually works (including its weirdo 3-teired OO framework and what's *really* going on with its lazy evaluation), go here. The metaprogramming aspects are extremely useful (code that writes code!).
   - [Writing Fast R Code](http://datascienceplus.com/strategies-to-speedup-r-code/) Crucial. Naive for loops can be real bad in R. 
@@ -34,14 +36,12 @@
   - Has useful labs that can be completed in R
 * [Elements of Statistical Learning] (http://statweb.stanford.edu/~tibs/ElemStatLearn/) by Trevor Hastie, Robert Tibshirani and Jerome Friedman - **free e-book**
   - For anyone who wants an advanced treatment of machine learning models and methods
+#### Articles/Blog Posts
+* [Approaching Almost any ML problem] (http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
 
 ## Probability & Statistics
 * [Kahn Academy Videos](https://www.khanacademy.org/math/probability)
   - Great introduction/review of statistics/probability concepts
-
-
-#### Articles/Blog Posts
-* [Approaching Almost any ML problem] (http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
 
 
 ### Misc
