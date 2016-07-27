@@ -1,5 +1,10 @@
 # Data Science Educational Resources
 
+## General
+* [Code Academy](https://www.codecademy.com/)
+  * Free site for interactively learning to code in many languages (eg. Python, HTML, SQL, Git etc)
+  * Highly recommended for absolute beginners to intermediate 
+
 ## R 
   - [Stat 133 at Berkeley](http://www.stat.berkeley.edu/~s133/all2011.pdf)
   - [Advanced R](http://adv-r.had.co.nz/) Hadley Wickham's interactive companion for his Advanced R book. If you want to learn how the language actually works (including its weirdo 3-teired OO framework and what's *really* going on with its lazy evaluation), go here. The metaprogramming aspects are extremely useful (code that writes code!).
@@ -8,8 +13,13 @@
 
 
 ## Python
-Python is powerful. You can do just about everything purely in Python.
 
+* [Pandas Cheat Sheet](http://www.webpages.uidaho.edu/~stevel/504/Pandas%20DataFrame%20Notes.pdf)
+  * Very useful to print out and have handy. 
+
+#### Books
+* [Python for Data Analysis](https://www.amazon.com/Python-Data-Analysis-Wrangling-IPython/dp/1449319793) by Wes Mckinney
+  * Great resource for learning how to work with the data analysis tools in Python
 
 ## Machine Learning
 
