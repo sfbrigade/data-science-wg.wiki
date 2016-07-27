@@ -20,6 +20,8 @@
   * Great resource for learning how to work with the data analysis tools in Python
 
 ## Machine Learning
+* [Machine Learning Youtube course](https://www.youtube.com/playlist?list=PLD0F06AA0D2E8FFBA)
+  * Many machine learning algorithms and concepts explained very well
 
 #### Books
 * [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) by by Trevor Hastie and Rob Tibshirani -  **Free e-book**
