@@ -29,10 +29,10 @@
   * Comprehensive introduction to machine learning and underlying mechanisms for various algorithms
 
 #### Books
-* [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) by by Trevor Hastie and Rob Tibshirani -  **Free e-book**
+* [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) by by Trevor Hastie and Rob Tibshirani -  **free e-book**
   - Must-read for anyone interested in Machine Learning and aimed at a less mathematically inclined audience
   - Has useful labs that can be completed in R
-* Elements of Statistical Learning (http://statweb.stanford.edu/~tibs/ElemStatLearn/) by Trevor Hastie, Robert Tibshirani and Jerome Friedman
+* [Elements of Statistical Learning] (http://statweb.stanford.edu/~tibs/ElemStatLearn/) by Trevor Hastie, Robert Tibshirani and Jerome Friedman - **free e-book**
   - For anyone who wants an advanced treatment of machine learning models and methods
 
 ## Probability & Statistics
