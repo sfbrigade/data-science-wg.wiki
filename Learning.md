@@ -31,15 +31,13 @@
   * Must-read for anyone interested in Machine Learning and aimed at a less mathematically inclined audience
   * Has useful labs that can be completed in R
 
-### Misc
-* [Git Tutorial](https://try.github.io/levels/1/challenges/1)
-  * 15 minute tutorial for getting started with Git
-
-
 #### Articles/Blog Posts
 * [Approaching Almost any ML problem] (http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
 
 
+### Misc
+* [Git Tutorial](https://try.github.io/levels/1/challenges/1)
+  * 15 minute tutorial for getting started with Git
 
 ## Useful Blogs/Sites to follow
 * [Data-Tau](http://www.datatau.com/)
