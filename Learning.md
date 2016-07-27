@@ -24,7 +24,7 @@
 ## Machine Learning
 
 #### Books
-* [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) **Free e-book**
+* [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) by by Trevor Hastie and Rob Tibshirani -  **Free e-book**
   * Must-read for anyone interested in Machine Learning and aimed at a less mathematically inclined audience
   * Has useful labs that can be completed in R
 
