@@ -38,6 +38,9 @@ Data Science Tools
 * [seaborn](https://web.stanford.edu/~mwaskom/software/seaborn/) For creating 'prettier' data visualizations
 * [scikit-learn](http://scikit-learn.org/stable) Commonly used machine learning library
 
+* [psycopg](http://initd.org/psycopg/) PostgreSQL adapter for Python. Easy to use and reliable
+* [nltk](http://www.nltk.org/) Extensive library for doing natural language processing (NLP)
+* [itertools](https://docs.python.org/2/library/itertools.html) Extremely useful library for faster/efficient looping in Python.  Not the easiest to use but read [this](http://jmduke.com/posts/a-gentle-introduction-to-itertools/) and give it a shot
 
 # Spark
 
