@@ -31,6 +31,8 @@
 
 
 
-### Useful Blogs to follow
+### Useful Blogs/Sites to follow
+* [Data-Tau](http://www.datatau.com/)
+  * Trending news in data science and analytics
 * [Insight's Data Science Blog](http://insightdatascience.com/blog/)
 * [Multi-threaded by Stitch Fix](http://multithreaded.stitchfix.com/blog/)
