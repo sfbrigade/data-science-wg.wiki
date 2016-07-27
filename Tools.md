@@ -4,7 +4,7 @@ Data Science Tools
 # R
 
 ### IDEs
-* [R-Studio](https://www.rstudio.com/) Just don't use R without this. Just don't
+* [R-Studio](https://www.rstudio.com/) Just don't use R without this. Just don't..
 
 
 ### Packages
