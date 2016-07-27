@@ -21,8 +21,8 @@
 
 * [Learn Python the Hard Way](http://learnpythonthehardway.org/book/)
   * Free interactive 'book' for learning how to code in Python and intended for beginners/intermediate users
-* [Learn to Program Coursera Course] https://www.coursera.org/learn/learn-to-program
-  * Great course for learning how to code in Python. It's how I initially learned Python
+* [Learn to Program Coursera Course] (https://www.coursera.org/learn/learn-to-program)
+  * Great course for learning how to code in Python. How I initially learned Python
 
 * [Pandas Cheat Sheet](http://www.webpages.uidaho.edu/~stevel/504/Pandas%20DataFrame%20Notes.pdf)
   * Very useful to print out and have handy. 
@@ -54,7 +54,7 @@
 
 ### Misc
 * [Git Tutorial](https://try.github.io/levels/1/challenges/1)
-  * 15 minute tutorial for getting started with Git
+  * Free 15 minute tutorial for getting started with Git
 
 ## Useful Blogs/Sites to follow
 * [Data-Tau](http://www.datatau.com/)
