@@ -50,3 +50,12 @@ Data Science Tools
 - [Data Bricks powered by Spark] (https://databricks.com/try-databricks) 
     * Free Community Edition that lets you spin up a small Spark cluster from any browser!
 
+# APIs and Misc Resources
+
+- [GeoNames](http://www.geonames.org/export/web-services.html) REST API that returns ZIP Codes, and other properties, from Lat/Lon points
+- [Data Science Toolkit](http://www.datasciencetoolkit.org/) Variety of tools including Street Address to Coordinates, Coordinates to Political Areas, Coordinates to Statistics, and several Text parsing/sentiment tools.
+ - [FCC Census Block Conversions](https://www.fcc.gov/general/census-block-conversions-api) API for getting the census tract from a Lat/Lon
+- [SoQL](https://dev.socrata.com/docs/functions/) Socrata, which hosts SF Open Data, has API access for every data set and a variety of SQL-like functions that make queries powerful
+- [CitySDK](https://github.com/uscensusbureau/citysdk) The Census Bureau has a SDK package and [API](https://github.com/uscensusbureau/citysdk/blob/master/src/api/README.md). You'll have to sign up for a key, but it's free.
+
+
