@@ -1,5 +1,9 @@
 # Data Science Educational Resources
 
+**NOTE:   If you would like to suggest a tool to be added to this page please send a DM to Rocio on Slack with a link to the tool and a short description.**
+* **Please limit suggestions to tools you have had some experience using**
+
+
 ## General
 * [Code Academy](https://www.codecademy.com/)
   * Free site for interactively learning to code in many languages (eg. Python, HTML, SQL, Git etc)
