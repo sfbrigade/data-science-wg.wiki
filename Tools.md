@@ -1,7 +1,8 @@
 Data Science Tools
 ===================
 
-** \*PLEASE READ: If you would like to suggest a tool to be added to this page please send a DM to Rocio on Slack with a link to the tool and a short description.  Please limit suggestions to tools you have had some experience using, since we want this list to be of quality**
+**PLEASE READ:   If you would like to suggest a tool to be added to this page please send a DM to Rocio on Slack with a link to the tool and a short description.**
+* **Please limit suggestions to tools you have had some experience using, since we want this list to be of quality**
 
 
 # R
