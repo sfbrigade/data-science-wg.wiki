@@ -1,7 +1,7 @@
 # Data Science Educational Resources
 
-**NOTE:   If you would like to suggest a tool to be added to this page please send a DM to Rocio on Slack with a link to the tool and a short description.**
-* **Please limit suggestions to tools you have had some experience using**
+**NOTE:   If you would like to suggest a resource to be added to this page please send a DM to Rocio on Slack with a link to the tool and a short description.**
+* **Please limit suggestions to resources you have had some experience using**
 
 
 ## General
