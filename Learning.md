@@ -2,6 +2,7 @@
 
 **NOTE:   If you would like to suggest a resource to be added to this page please send a DM to Rocio on Slack with a link to the tool and a short description.**
 * **Please limit suggestions to resources you have had some experience using**
+* If there is a specific topic you would like to see covered here please let her know as well.  This page is a work in progress!
 
 
 ## General
