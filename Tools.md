@@ -35,8 +35,10 @@ Data Science Tools
 # Python
 
 ### IDEs
-* [jupyter notebooks](https://ipython.org/notebook.html) Interactive workbooks
+* [jupyter notebooks](https://ipython.org/notebook.html) Interactive workbooks for data analysis in Python
+* [Rodeo](https://www.yhat.com/products/rodeo) Promising IDE similar to RStudio for data analysis in Python.  Still a fairly new project so may be buggy
 * [PyCharm](https://www.jetbrains.com/pycharm/) Python IDE with integrated terminal and neat features such as smart autocomplete and SQL database interfaces
+
 
 ### Packages
 - [pandas](http://pandas.pydata.org/) Data wrangling/manipulation
@@ -47,7 +49,7 @@ Data Science Tools
 
 * [psycopg](http://initd.org/psycopg/) PostgreSQL adapter for Python. Easy to use and reliable
 * [nltk](http://www.nltk.org/) Extensive library for doing natural language processing (NLP).  However to take advantage of different corpora they need to be downloaded separately using nltk.download()
-* [itertools](https://docs.python.org/2/library/itertools.html) Extremely useful library for faster/efficient looping in Python.  Not the easiest to use but read [this](http://jmduke.com/posts/a-gentle-introduction-to-itertools/) and give it a shot
+* [itertools](https://docs.python.org/2/library/itertools.html) Extremely useful library for faster/efficient looping in Python.  Not the easiest for beginners, but read [this](http://jmduke.com/posts/a-gentle-introduction-to-itertools/) and give it a shot
 
 # Spark
 
