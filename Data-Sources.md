@@ -1,5 +1,13 @@
 # Data Sources
 
+### Bay Area Open Data Portals
 * [San Francisco Open Data Portal](https://data.sfgov.org/)
- - Rich source of data and tools for exploring data relevant to city of San Francisco
+* [Oakland Open Data Portal](https://data.oaklandnet.com/)
+* [Berkeley Open Data Portal](https://data.cityofberkeley.info/)
+
+
+* [Open Data.Gov] (https://www.data.gov/open-gov/)
+ - Major hub for open government data, include links to national and statewide level data portals
+* [College ScoreCard](https://collegescorecard.ed.gov/data/)
+ - Data on US. Colleges and financial outcomes of graduating students
 
