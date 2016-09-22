@@ -65,3 +65,11 @@ Data Science Tools
 - [CitySDK](https://github.com/uscensusbureau/citysdk) The Census Bureau has a SDK package and [API](https://github.com/uscensusbureau/citysdk/blob/master/src/api/README.md). You'll have to sign up for a key, but it's free.
 
 
+## R vs. Python - Which to use?
+* You may have come across this so called wars between the two languages and endless forums/blog posts/articles discussing the merits between the two. Most people who argue one is "better" than the other usually has way more experience in the language they are rooting for. Read this [blog post] (http://wesmckinney.com/blog/the-problem-with-the-data-science-language-wars/) by Wes Mckinney (avid python and pandas developer) on the topic.  
+
+  - [This KD Nuggets articles](http://www.kdnuggets.com/2015/05/r-vs-python-data-science.html) provides a nice overview on the pros and cons of the two languages.
+- In short there is no clear answer and it depends on your level and career goals.  
+- Personally, I code in both and use the language I think is best/fastest for the job at hand.  I feel that it has been advantageous to be able to use both since I can take advantage of the strengths each individual language has to offer.
+- If you are new to coding I recommend learning Python first since it is much more interpretable than R and is a true scripting language, which makes it easier to learn.
+
