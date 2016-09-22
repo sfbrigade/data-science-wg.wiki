@@ -61,7 +61,12 @@
   - [Part 3](http://allendowney.blogspot.com/2016/05/probability-is-hard-part-three.html)
   - [Part 4](http://allendowney.blogspot.com/2016/05/probability-is-hard-part-four.html)
 
-### Misc
+## SQL
+* [SQL Zoo](http://sqlzoo.net/)
+ - Extensive interactive tutorials
+* [SQL Schools from Mode Analytics](https://sqlschool.modeanalytics.com/toc/)
+  - Thorough explanations with some interactivity
+## Misc
 * [Git Tutorial](https://try.github.io/levels/1/challenges/1)
   * Free 15 minute tutorial for getting started with Git
 
