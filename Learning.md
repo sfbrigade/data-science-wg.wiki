@@ -55,7 +55,11 @@
 ## Probability & Statistics
 * [Kahn Academy Videos](https://www.khanacademy.org/math/probability)
   - Great introduction/review of statistics/probability concepts
-
+* **Probability is hard** blog series by Allen Downey 
+  - [Part 1](http://allendowney.blogspot.com/2016/05/probability-is-hard.html)
+  - [Part 2](http://allendowney.blogspot.com/2016/05/probability-is-hard-part-two.html)
+  - [Part 3](http://allendowney.blogspot.com/2016/05/probability-is-hard-part-three.html)
+  - [Part 4](http://allendowney.blogspot.com/2016/05/probability-is-hard-part-four.html)
 
 ### Misc
 * [Git Tutorial](https://try.github.io/levels/1/challenges/1)
@@ -66,3 +70,6 @@
   * Trending news in data science and analytics
 * [Insight's Data Science Blog](http://insightdatascience.com/blog/)
 * [Multi-threaded by Stitch Fix](http://multithreaded.stitchfix.com/blog/)
+  * Blog of work and resources from one of the largest data science teams in tech
+* [Probably Overthinking It](http://allendowney.blogspot.com/)
+  - Blog By Allen Downey author of multiple useful statistics and coding books
