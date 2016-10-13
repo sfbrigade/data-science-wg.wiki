@@ -67,7 +67,7 @@
 * [SQL Schools from Mode Analytics](https://sqlschool.modeanalytics.com/toc/)
   - Thorough explanations with some interactivity
 
-## NLP Natural Language Processing
+## Natural Language Processing
 * [Gentle Introduction to Topic Modelling](https://eight2late.wordpress.com/2015/09/29/a-gentle-introduction-to-topic-modeling-using-r/)
   - Topic Modelling specifically the  Latent Dirichlet Allocation (LDA) algorithm
 * [Text Mining in R](http://onepager.togaware.com/TextMiningO.pdf)
