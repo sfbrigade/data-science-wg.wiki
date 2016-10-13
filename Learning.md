@@ -69,7 +69,7 @@
 
 ## Natural Language Processing
 * [Gentle Introduction to Topic Modelling](https://eight2late.wordpress.com/2015/09/29/a-gentle-introduction-to-topic-modeling-using-r/)
-  - Topic Modelling specifically the  Latent Dirichlet Allocation (LDA) algorithm
+  - Topic Modelling using the popular  Latent Dirichlet Allocation (LDA) algorithm
 * [Text Mining in R](http://onepager.togaware.com/TextMiningO.pdf)
   - Manual for various methods in text-mining (pre-processing, term-frequencies, analysis)
 
