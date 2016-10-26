@@ -36,6 +36,11 @@
 * [Python for Data Analysis](https://www.amazon.com/Python-Data-Analysis-Wrangling-IPython/dp/1449319793) by Wes Mckinney
   * Great resource for learning how to work with the data analysis tools in Python
 
+## Data Processing and Cleaning 
+* [Getting and Cleaning Data] (https://www.coursera.org/learn/data-cleaning)
+  - Important Class.  Even if you dont code in R you can follow the examples and 
+
+
 ## Machine Learning
 * [Machine Learning Youtube course](https://www.youtube.com/playlist?list=PLD0F06AA0D2E8FFBA)
   * Many machine learning algorithms and concepts explained very well
