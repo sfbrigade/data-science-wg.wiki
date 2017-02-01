@@ -82,6 +82,9 @@
 ## Misc
 * [Git Tutorial](https://try.github.io/levels/1/challenges/1)
   * Free 15 minute tutorial for getting started with Git
+* [Web Scraping Tutorial](http://www.jeannicholashould.com/python-web-scraping-tutorial-for-craft-beers.html)
+  * Using python tools including BeautifulSoup
+
 
 ## Useful Blogs/Sites to follow
 * [Data-Tau](http://www.datatau.com/)
