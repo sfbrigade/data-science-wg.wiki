@@ -39,7 +39,7 @@
 
 ## Data Processing and Cleaning 
 * [Getting and Cleaning Data] (https://www.coursera.org/learn/data-cleaning)
-  - Important Class.  Even if you dont code in R you can follow the examples and 
+  - Important Class.  Even if you don't code in R you can follow the examples and understand the proper methods and BEST PRACTICES for data processing 
 
 
 ## Machine Learning
