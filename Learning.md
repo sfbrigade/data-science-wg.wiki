@@ -11,6 +11,7 @@
   * Highly recommended for absolute beginners to intermediate 
 * [Learn DataSci.com](http://www.learndatasci.com/best-data-science-online-courses/)
   * Comprehensive list of online data science courses
+* [Ranking of Intro Data Science Course] (https://medium.freecodecamp.com/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e#.2i595bbl9)
 
 ## R 
 
