@@ -12,6 +12,7 @@
 * [Learn DataSci.com](http://www.learndatasci.com/best-data-science-online-courses/)
   * Comprehensive list of online data science courses
 * [Ranking of Intro Data Science Courses] (https://medium.freecodecamp.com/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e#.2i595bbl9)
+  * Pretty extensive and methodical approach to ranking courses. Definitely check out to find a course that is right for you!
 
 ## R 
 
@@ -19,6 +20,8 @@
   - Neat interactive way to learn how to do many things in R
 * [R for Cats](http://rforcats.net/)
   - Being a cat/cat-lover not a strict requirement. Introduction to R for complete beginners
+* [Data Science with R](http://garrettgman.github.io/)
+  - Companion Website to the Book with the same name 
 * [Stat 133 at Berkeley](http://www.stat.berkeley.edu/~s133/all2011.pdf)
 * [Advanced R](http://adv-r.had.co.nz/) Hadley Wickham's interactive companion for his Advanced R book. If you want to learn how the language actually works (including its weirdo 3-teired OO framework and what's *really* going on with its lazy evaluation), go here. The metaprogramming aspects are extremely useful (code that writes code!).
   - [Writing Fast R Code](http://datascienceplus.com/strategies-to-speedup-r-code/) Crucial. Naive for loops can be real bad in R. 
@@ -40,6 +43,8 @@
 ## Data Processing and Cleaning 
 * [Getting and Cleaning Data] (https://www.coursera.org/learn/data-cleaning)
   - Important Class.  Even if you don't code in R you can follow the examples and understand the proper methods and BEST PRACTICES for data processing 
+* [Introduction to reshape2](http://seananderson.ca/2013/10/19/reshape.html)
+  - reshape2 is one of the most used packages for transforming data between long and wide formats. Useful to follow along to understand some fundamentals of data transformations
 
 
 ## Machine Learning
