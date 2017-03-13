@@ -84,6 +84,11 @@
 * [Text Mining in R](http://onepager.togaware.com/TextMiningO.pdf)
   - Manual for various methods in text-mining (pre-processing, term-frequencies, analysis)
 
+## Deep Learning
+* [Deep Learning](http://www.deeplearningbook.org/)
+  - Free Online Textbook by Ian Goodfellow, Yoshua Bengio, Aaron Courville
+  - Intro Chapters also cover a lot of the math needed for Deep Learning Models
+
 
 ## Misc
 * [Git Tutorial](https://try.github.io/levels/1/challenges/1)
