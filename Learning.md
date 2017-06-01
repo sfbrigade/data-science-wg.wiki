@@ -57,11 +57,11 @@
 * [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) by by Trevor Hastie and Rob Tibshirani -  **free e-book**
   - Must-read for anyone interested in Machine Learning and aimed at a less mathematically inclined audience
   - Has useful labs that can be completed in R
-* [Elements of Statistical Learning] (http://statweb.stanford.edu/~tibs/ElemStatLearn/) by Trevor Hastie, Robert Tibshirani and Jerome Friedman - **free e-book**
+* [Elements of Statistical Learning](http://statweb.stanford.edu/~tibs/ElemStatLearn/) by Trevor Hastie, Robert Tibshirani and Jerome Friedman - **free e-book**
   - For anyone who wants an advanced treatment of machine learning models and methods
 
 #### Articles/Blog Posts
-* [Approaching Almost any ML problem] (http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
+* [Approaching Almost any ML problem](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
 
 ## Probability & Statistics
 * [Kahn Academy Videos](https://www.khanacademy.org/math/probability)
