@@ -30,8 +30,10 @@
 
 * [Learn Python the Hard Way](http://learnpythonthehardway.org/book/)
   * Free interactive 'book' for learning how to code in Python and intended for beginners/intermediate users
-* [Learn to Program Coursera Course] (https://www.coursera.org/learn/learn-to-program)
+* [Learn to Program Coursera Course](https://www.coursera.org/learn/learn-to-program)
   * Great course for learning how to code in Python. How I initially learned Python
+* [Python For Scientists and Engineers](http://pythonforengineers.com/python-for-scientists-and-engineers/)
+  * Free e-book for Python that is focused on Data Analysis and ML
 
 * [Pandas Cheat Sheet](http://www.webpages.uidaho.edu/~stevel/504/Pandas%20DataFrame%20Notes.pdf)
   * Very useful to print out and have handy. 
