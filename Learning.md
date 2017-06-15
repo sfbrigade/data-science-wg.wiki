@@ -54,6 +54,9 @@
   * Many machine learning algorithms and concepts explained very well
 * [Andrew Ng's Course on Machine Learning](https://www.coursera.org/learn/machine-learning)
   * Comprehensive introduction to machine learning and underlying mechanisms for various algorithms
+* [Machine Learning/Deep Learning Cheat Sheets](https://medium.com/@kailashahirwar/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5)
+  * Collection of relevant cheat sheets: [github link](https://github.com/kailashahirwar/cheatsheets-ai)
+
 
 #### Books
 * [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) by by Trevor Hastie and Rob Tibshirani -  **free e-book**
