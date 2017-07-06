@@ -1,4 +1,4 @@
-## Interested and/or new to the Data Science Group?
+## Interested in and/or new to the Data Science Group?
 
 > Here is a guide to help you get started with the group and find a place for yourself here.  All skills and levels are welcome and if you put in the effort you will get to contribute to some amazing projects!
 
