@@ -38,4 +38,4 @@
 * Start your own project!
 
 ## To reach out to a project:
-* See who the project leads and contacts are (These should be on the Repo's README). Find them at Hack Night or on slack.  If they are not around do not get discouraged.  If you need help find or contact @rocio and/or @sanat!
+* See who the project leads and contacts are (These should be on the repo's README). Say hello to any of them at a Hack Night or ping them on slack.  If they are not around do not get discouraged, we are all volunteers and sometimes get busy!  If you need help find or contact either of the team leads, @rocio and/or @sanat.
