@@ -15,7 +15,7 @@
 ### Find your level and explore the suggestions below them. These are just ideas!
 
 #### Beginner 
-* Check out the Repos(https://github.com/sfbrigade/data-science-wg/blob/master/README.md) of the current projects. Explore!
+* Check out the [current project repos](https://github.com/sfbrigade/data-science-wg/blob/master/README.md) of the current projects. Explore!
 * Offer to write a blog post about any of the current projects.  This will allow you to learn more about the inner workings of a data science project and more importantly, what makes a good data science project.  
 * Check out the [Learning Resources](https://github.com/sfbrigade/data-science-wg/wiki/Learning) and start learning some Python or R.  
 * Download a dataset from one of these [sources](https://github.com/sfbrigade/data-science-wg/wiki/Data-Sources) and follow a tutorial or two on said dataset. Explore!
