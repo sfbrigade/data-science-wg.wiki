@@ -1,8 +1,8 @@
-### Interested and/or new to the Data Science Group?
+## Interested and/or new to the Data Science Group?
 
 > Here is a guide to help you get started with the group and find a place for yourself here.  All skills and levels are welcome and if you put in the effort you will get to contribute to some amazing projects!
 
-**Figure out what level you are at for Data Science Technical Skills:**
+### Figure out what level you are at for Data Science Technical Skills:
 
 * *Beginner*: Little to no coding experience.  Knows a bit of excel and familiar with some statistical concepts.  Has heard of a linear regression.  
 
@@ -12,21 +12,30 @@
 
 * *Advanced/Expert*: All of the above and more. Has coded or helped code multiple working data science projects already. May even have a related job or has won some kaggles.  
 
-### Beginner 
-* Check the Repos of the current projects. 
-* Offer to write a blog post about any of the existing projects.  This will allow you 
-* Check out the [Learning Resources](https://github.com/sfbrigade/data-science-wg/wiki/Learning) and start learning som python or R
-* Download a dataset from one of these [sources](https://github.com/sfbrigade/data-science-wg/wiki/Data-Sources) and follow a tutorial or two on said dataset
-* Develop an idea for a potential project, pitch it and recruit members with more experience.  Become the project owner/manager and learn first hand how a data science project is implemented from start to finish.
+### Find your level and explore the suggestions below them. These are just ideas!
 
-### Novice
-* All suggestions
+#### Beginner 
+* Check the Repos of the current projects.   
+* Offer to write a blog post about any of the current projects.  This will allow you to learn more about the inner workings of a data science project and more importantly, what makes a good data science project.  
+* Check out the [Learning Resources](https://github.com/sfbrigade/data-science-wg/wiki/Learning) and start learning some Python or R.  
+* Download a dataset from one of these [sources](https://github.com/sfbrigade/data-science-wg/wiki/Data-Sources) and follow a tutorial or two on said dataset. Explore!
+* Fork or clone a repo and try to run the code yourself. Experiment and ask participants questions.
+* In this process you may develop an idea for a potential project.  Pitch it and recruit members with more experience.  Become the project owner/manager and learn first hand how a data science project is implemented from start to finish.
 
+#### Novice
+* All suggestions above plus..
+* See if there is any data exploration or cleaning needed for a dataset in a current project.  They may be in early stages or have some lingering questions they would like to explore but haven't had time yet to do.
+* Offer to do some QA on a project. Fork a project and test how reproducible the data pipelines and analysis are.  Find bugs or if it is an analysis find parts that are unclear or plots that can be improved on.
 
 ### Intermediate
+* All suggestions above plus...
+* Become an active contributor to a project. Prototype some machine learning models, test some hypotheses, create useful data visualizations, or help with frontend/backend/DBA work if the project needs it.
 
 ### Advanced/Expert 
-* Fork and revive an inactive project that was never finished
-* Bring New Life into a finished project
-* Offer to help lead a project
+* Fork and revive an inactive project that was never finished.
+* Bring new life into a finished project.
+* Offer to help lead a project.
 * Start your own project!
+
+## To reach out to a project:
+* See who the project leads and contacts are (These should be on the Repo's README). Find them at Hack Night or on slack.  If they are not around do not get discouraged.  If you need help find or contact @rocio and/or @sanat!
