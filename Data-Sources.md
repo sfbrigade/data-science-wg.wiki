@@ -7,7 +7,7 @@
 
 
 ### Other
-* [Open Data Dot Gov] (https://www.data.gov/open-gov/)   
+* [Open Data Dot Gov](https://www.data.gov/open-gov/)   
     - Major hub for open government data, include links to national and statewide level data portals
 * [College ScoreCard](https://collegescorecard.ed.gov/data/)
     - Data on US. Colleges and financial outcomes of graduating students
