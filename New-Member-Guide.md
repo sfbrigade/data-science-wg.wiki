@@ -19,8 +19,8 @@
 * Offer to write a blog post about any of the current projects.  This will allow you to learn more about the inner workings of a data science project and more importantly, what makes a good data science project.  
 * Check out the [Learning Resources](https://github.com/sfbrigade/data-science-wg/wiki/Learning) and start learning some Python or R.  
 * Download a dataset from one of these [sources](https://github.com/sfbrigade/data-science-wg/wiki/Data-Sources) and follow a tutorial or two on said dataset. Explore!
-* Fork or clone a repo and try to run the code yourself. Experiment and ask participants questions.
-* In this process you may develop an idea for a potential project.  Pitch it and recruit members with more experience.  Become the project owner/manager and learn first hand how a data science project is implemented from start to finish.
+* Fork or clone a repo and try to run the code yourself. Experiment with the code and data and feel free to ping team members with ideas and questions.
+* In this process you may develop an idea for a potential project.  Pitch it and recruit members with more experience (They can help you scope your project and/or contribute code and analysis work).  Become the project owner/manager and learn first hand how a data science project is implemented from start to finish.
 
 #### Novice
 * All suggestions above plus..
@@ -38,4 +38,4 @@
 * Start your own project!
 
 ## To reach out to a project:
-* See who the project leads and contacts are (These should be on the repo's README). Say hello to any of them at a Hack Night or ping them on slack.  If they are not around do not get discouraged, we are all volunteers and sometimes get busy!  If you need help find or contact either of the team leads, @rocio and/or @sanat.
+* See who the project leads and contacts are (These should be on the repo's README). Say hello to any of them at a Hack Night or ping them on slack.  If they are not around do not get discouraged, we are all volunteers and sometimes get busy!  If you need help or advice find or contact either of the team leads, @rocio and/or @sanat.
