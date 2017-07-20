@@ -1,6 +1,6 @@
 ## Interested in and/or new to the Data Science Group?
 
-> Here is a guide to help you get started with the group and find a place for yourself here.  All skills and levels are welcome and if you put in the effort you will get to contribute to some amazing projects!
+> Here is a guide (for those with a technical background or wish to develop one!) to help you get started with the group and find a place for yourself here.  All skills and levels are welcome and if you put in the effort you will get to contribute to some amazing projects!
 
 ### Figure out what level you are at for Data Science Technical Skills:
 
