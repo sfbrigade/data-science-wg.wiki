@@ -2,6 +2,8 @@
 
 > Here is a guide (for those with a technical background or wish to develop one!) to help you get started with the group and find a place for yourself here.  All skills and levels are welcome and if you put in the effort you will get to contribute to some amazing projects!
 
+### Join Our Slack Channel data-science in the sfbrigade slack.  Not on slack? Go [here](http://c4a.me/cfsfslack) to request access.
+
 ### Figure out what level you are at for Data Science Technical Skills:
 
 * *Beginner*: Little to no coding experience.  Knows a bit of excel and familiar with some statistical concepts.  Has heard of a linear regression.  
