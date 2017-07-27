@@ -36,7 +36,7 @@
 ### Advanced/Expert 
 * Fork and revive an inactive project that was never finished.
 * Bring new life into a finished project.
-* Offer to help lead a project.
+* Offer to help lead a project, do some modelling, and/or provide technical feedback.
 * Start your own project!
 
 ## To reach out to a project:
