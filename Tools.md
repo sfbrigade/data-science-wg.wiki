@@ -66,7 +66,7 @@ Data Science Tools
 
 
 ## R vs. Python - Which to use?
-* You may have come across this so called wars between the two languages and endless forums/blog posts/articles discussing the merits between the two. Most people who argue one is "better" than the other usually has way more experience in the language they are rooting for. Read this [blog post] (http://wesmckinney.com/blog/the-problem-with-the-data-science-language-wars/) by Wes Mckinney (avid python and pandas developer) on the topic.  
+* You may have come across this so called wars between the two languages and endless forums/blog posts/articles discussing the merits between the two. Most people who argue one is "better" than the other usually has way more experience in the language they are rooting for. Read this [blog post](http://wesmckinney.com/blog/the-problem-with-the-data-science-language-wars/) by Wes Mckinney (avid python and pandas developer) on the topic.  
 
   - [This KD Nuggets article](http://www.kdnuggets.com/2015/05/r-vs-python-data-science.html) provides a nice overview on the pros and cons of the two languages.
   - In short there is no clear answer and it depends on your level and career goals.  
