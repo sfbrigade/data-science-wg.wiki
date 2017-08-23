@@ -89,6 +89,11 @@
 * [Text Mining in R](http://onepager.togaware.com/TextMiningO.pdf)
   - Manual for various methods in text-mining (pre-processing, term-frequencies, analysis)
 
+## Spark
+* [Mastering Spark GitBook](https://www.gitbook.com/book/jaceklaskowski/mastering-apache-spark/details)
+  - Free online textbook (pdf available) on many topics in Spark
+
+
 ## Deep Learning
 * [Deep Learning](http://www.deeplearningbook.org/)
   - Free Online Textbook by Ian Goodfellow, Yoshua Bengio, Aaron Courville
