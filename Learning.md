@@ -15,7 +15,6 @@
   * Pretty extensive and methodical approach to ranking courses. Definitely check out to find a course that is right for you!
 
 ## R 
-
 * [swirl: Learn R, in R](http://swirlstats.com/)
   - Neat interactive way to learn how to do many things in R
 * [R for Cats](http://rforcats.net/)
@@ -27,14 +26,12 @@
   - [Writing Fast R Code](http://datascienceplus.com/strategies-to-speedup-r-code/) Crucial. Naive for loops can be real bad in R. 
 
 ## Python
-
 * [Learn Python the Hard Way](http://learnpythonthehardway.org/book/)
   * Free interactive 'book' for learning how to code in Python and intended for beginners/intermediate users
 * [Learn to Program Coursera Course](https://www.coursera.org/learn/learn-to-program)
   * Great course for learning how to code in Python. How I initially learned Python
 * [Python For Scientists and Engineers](http://pythonforengineers.com/python-for-scientists-and-engineers/)
   * Free e-book for Python that is focused on Data Analysis and ML
-
 * [Pandas Cheat Sheet](http://www.webpages.uidaho.edu/~stevel/504/Pandas%20DataFrame%20Notes.pdf)
   * Very useful to print out and have handy. 
 
@@ -51,11 +48,11 @@
 
 ## Machine Learning
 * [Machine Learning Youtube course](https://www.youtube.com/playlist?list=PLD0F06AA0D2E8FFBA)
-  * Many machine learning algorithms and concepts explained very well
+   - Many machine learning algorithms and concepts explained very well
 * [Andrew Ng's Course on Machine Learning](https://www.coursera.org/learn/machine-learning)
-  * Comprehensive introduction to machine learning and underlying mechanisms for various algorithms
+   - Comprehensive introduction to machine learning and underlying mechanisms for various algorithms
 * [Machine Learning/Deep Learning Cheat Sheets](https://medium.com/@kailashahirwar/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5)
-  * Collection of relevant cheat sheets: [github link](https://github.com/kailashahirwar/cheatsheets-ai)
+   - Collection of relevant cheat sheets: [github link](https://github.com/kailashahirwar/cheatsheets-ai)
 
 
 #### Books
@@ -90,6 +87,8 @@
   - Manual for various methods in text-mining (pre-processing, term-frequencies, analysis)
 
 ## Spark
+* [Apache Spark: An Introduction](https://www.dataquest.io/blog/apache-spark/)
+  - Nice introduction to what Spark(and Pyspark) is with code snippets
 * [Mastering Spark GitBook](https://www.gitbook.com/book/jaceklaskowski/mastering-apache-spark/details)
   - Free online textbook (pdf available) on many topics in Spark
 
