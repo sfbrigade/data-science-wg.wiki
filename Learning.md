@@ -80,7 +80,7 @@
 
 ## SQL
 * [SQL Zoo](http://sqlzoo.net/)
- - Extensive interactive tutorials
+  - Extensive interactive tutorials
 * [SQL Schools from Mode Analytics](https://sqlschool.modeanalytics.com/toc/)
   - Thorough explanations with some interactivity
 
@@ -95,7 +95,6 @@
   - Nice introduction to what Spark(and Pyspark) is with code snippets
 * [Mastering Spark GitBook](https://www.gitbook.com/book/jaceklaskowski/mastering-apache-spark/details)
   - Free online textbook (pdf available) on many topics in Spark
-
 
 ## Deep Learning
 * [Deep Learning](http://www.deeplearningbook.org/)
