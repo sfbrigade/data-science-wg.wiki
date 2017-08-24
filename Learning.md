@@ -19,6 +19,10 @@
   - Neat interactive way to learn how to do many things in R
 * [R for Cats](http://rforcats.net/)
   - Being a cat/cat-lover not a strict requirement. Introduction to R for complete beginners
+* [R Cookbook](http://www.cookbook-r.com/)
+  - Useful Guide with lots of Examples
+* [R For Data Science] 
+  - Companion Website to Book by Hadley Wickham and Garrett Grolemund
 * [Data Science with R](http://garrettgman.github.io/)
   - Companion Website to the Book with the same name 
 * [Stat 133 at Berkeley](http://www.stat.berkeley.edu/~s133/all2011.pdf)
