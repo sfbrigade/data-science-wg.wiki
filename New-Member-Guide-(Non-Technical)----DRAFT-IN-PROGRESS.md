@@ -2,7 +2,7 @@
 
 > No worries!  We actually have a HUGE need for Non-Technical Roles.  Here is a guide (for those with non-technical backgrounds and/or interest) to help you get started with the group and find a place for yourself here.  All skills and levels are welcome and if you put in the effort you will get to contribute to some amazing projects!
 
-##### Join Our Slack Channel data-science in the sfbrigade slack.  Not on slack? Go [here](http://c4a.me/cfsfslack) to request access.
+**Join Our Slack Channel # data-science in the sfbrigade slack.  Not on slack? Go [here](http://c4a.me/cfsfslack) to request access.**
 
 ### Initial Steps
 
