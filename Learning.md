@@ -21,7 +21,7 @@
   - Being a cat/cat-lover not a strict requirement. Introduction to R for complete beginners
 * [R Cookbook](http://www.cookbook-r.com/)
   - Useful Guide with lots of Examples
-* [R For Data Science] 
+* [R For Data Science](http://r4ds.had.co.nz/)
   - Companion Website to Book by Hadley Wickham and Garrett Grolemund
 * [Data Science with R](http://garrettgman.github.io/)
   - Companion Website to the Book with the same name 
