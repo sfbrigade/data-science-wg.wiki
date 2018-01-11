@@ -1,4 +1,9 @@
 # GitHub Best Practices
+## Starting a repo for a DSWG project
+- Make sure the name for your repo is prefaced with `datasci-`.  This helps newcomers to the Data Science Working Group find projects they might be interested in.
+- Add a `README.md` to your repo!  See the [datasci-congressional-data](https://github.com/sfbrigade/datasci-congressional-data/blob/master/README.md) group as an example.
+- If you are not a member of the sfbrigade github group, you will have to join.
+
 ## Workflow
 The [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#feature-branch-workflow) is pretty great.
 
