@@ -60,11 +60,7 @@
 * [Machine Learning Specialization](https://www.coursera.org/specializations/machine-learning) from U. of Washington
    - Nice array of courses that dive a bit deeper into corea areas in Machine Learning (e.g. Regression, Classification)
 * [Machine Learning Udacity Course](https://classroom.udacity.com/courses/ud262)
- -  This course covers a lot of ground in ML beyond Regression (ensemble methods, SVMS, clustering..etc)
-
-* [Machine Learning/Deep Learning Cheat Sheets](https://medium.com/@kailashahirwar/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5)
-   - Collection of relevant cheat sheets: [github link](https://github.com/kailashahirwar/cheatsheets-ai)
-
+  - This course covers a lot of ground in ML beyond Regression (ensemble methods, SVMS, clustering..etc)
 
 #### Books
 * [Introduction to Statistical Learning](http://www-bcf.usc.edu/~gareth/ISL/) by by Trevor Hastie and Rob Tibshirani -  **free e-book**
@@ -77,6 +73,10 @@
 
 #### Articles/Blog Posts
 * [Approaching Almost any ML problem](http://blog.kaggle.com/2016/07/21/approaching-almost-any-machine-learning-problem-abhishek-thakur/)
+#### Misc.
+* [Machine Learning/Deep Learning Cheat Sheets](https://medium.com/@kailashahirwar/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5)
+   - Collection of relevant cheat sheets: [github link](https://github.com/kailashahirwar/cheatsheets-ai)
+
 
 ## Probability & Statistics
 * [Kahn Academy Videos](https://www.khanacademy.org/math/probability)
