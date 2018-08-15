@@ -58,7 +58,7 @@
 * [Andrew Ng's Course on Machine Learning](https://www.coursera.org/learn/machine-learning)
    - Comprehensive introduction to machine learning and underlying mechanisms for various algorithms
 * [Machine Learning Specialization](https://www.coursera.org/specializations/machine-learning) from U. of Washington
-   - Nice array of courses that dive a bit deeper into corea areas in Machine Learning (e.g. Regression, Classification)
+   - Nice array of courses that dive a bit deeper into core areas in Machine Learning (e.g. Regression, Classification)
 * [Machine Learning Udacity Course](https://classroom.udacity.com/courses/ud262)
   - This course covers a lot of ground in ML beyond Regression (ensemble methods, SVMS, clustering..etc)
 
