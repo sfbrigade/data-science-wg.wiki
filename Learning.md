@@ -65,7 +65,7 @@
   - Has useful labs that can be completed in R
 * [Elements of Statistical Learning](http://statweb.stanford.edu/~tibs/ElemStatLearn/) by Trevor Hastie, Robert Tibshirani and Jerome Friedman - **free e-book**
   - For anyone who wants an advanced treatment of machine learning models and methods
-* [Hands-On Machine Learning with Scikit-Learn & Tensoflow](http://shop.oreilly.com/product/0636920052289.do) **paid-book**
+* [Hands-On Machine Learning with Scikit-Learn & Tensoflow](http://shop.oreilly.com/product/0636920052289.do) by Aurelien Geron **paid-book**
   - Great overview of ML algorithms with accompanying code & applications in Python that you can practice with
 
 #### Articles/Blog Posts
