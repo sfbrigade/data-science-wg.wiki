@@ -7,14 +7,14 @@
 
 ## General
 * [Code Academy](https://www.codecademy.com/)
-  * Free site for interactively learning to code in many languages (eg. Python, HTML, SQL, Git etc)
-  * Highly recommended for absolute beginners to intermediate 
+  - Free site for interactively learning to code in many languages (eg. Python, HTML, SQL, Git etc)
+  - Highly recommended for absolute beginners to intermediate 
 * [Learn DataSci.com](http://www.learndatasci.com/best-data-science-online-courses/)
-  * Comprehensive list of online data science courses
+  - Comprehensive list of online data science courses
 * [Ranking of Intro Data Science Courses](https://medium.freecodecamp.com/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e#.2i595bbl9)
-  * Pretty extensive and methodical approach to ranking courses. Definitely check out to find a course that is right for you!
+  - Pretty extensive and methodical approach to ranking courses. Definitely check out to find a course that is right for you!
 * [Data Science Weekly List of DS Books](https://www.datascienceweekly.org/data-science-resources/data-science-books)
-- Digestible List of Books (Free/Paid) across many topics
+  - Digestible List of Books (Free/Paid) across many topics
 
 ## R 
 * [swirl: Learn R, in R](http://swirlstats.com/)
