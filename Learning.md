@@ -128,3 +128,6 @@
   * Blog of work and resources from one of the largest data science teams in tech
 * [Probably Overthinking It](http://allendowney.blogspot.com/)
   - Blog By Allen Downey author of multiple useful statistics and coding books
+
+## Awesome Studies for Inspiration
+* [The Opportunity Atlas](https://www.census.gov/newsroom/blogs/research-matters/2018/09/the_opportunity_atla.html)
