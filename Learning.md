@@ -7,7 +7,7 @@
 
 ## General
 * [Code Academy](https://www.codecademy.com/)
-  - Free site for interactively learning to code in many languages (eg. Python, HTML, SQL, Git etc)
+  -Site for interactively learning to code in many languages (eg. Python, HTML, SQL, Git etc)
   - Highly recommended for absolute beginners to intermediate 
 * [Learn DataSci.com](http://www.learndatasci.com/best-data-science-online-courses/)
   - Comprehensive list of online data science courses
@@ -33,7 +33,7 @@
 
 ## Python
 * [Learn Python the Hard Way](http://learnpythonthehardway.org/book/)
-  * Free interactive 'book' for learning how to code in Python and intended for beginners/intermediate users
+  *Interactive 'book' for learning how to code in Python and intended for beginners/intermediate users
 * [Learn to Program Coursera Course](https://www.coursera.org/learn/learn-to-program)
   * Great course for learning how to code in Python. How I initially learned Python
 * [Python For Scientists and Engineers](http://pythonforengineers.com/python-for-scientists-and-engineers/)
